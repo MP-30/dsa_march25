@@ -4,7 +4,6 @@ def solve(A):
             return
         print(n,end=" ")
         helper(n-1)
-
     helper(A)
     print()
 
