@@ -1,16 +1,7 @@
 def findAthFibonacci(A):
-    if A == 0:
+    if A <= 1:
         return A
-    elif A == 1 or A == 2:
-        return 1
-    else:
-        fibo = [0,1,1]
-        iterr = 3
-        while iterr <= A:
-            fibo.append(fibo[-1] + fibo[-2])
-
-            iterr +=1
-        return fibo[-1]
+    return findAthFibonacci(A-1) + findAthFibonacci(A-2)
 
 
-print(findAthFibonacci(2))
+print(findAthFibonacci(9))
